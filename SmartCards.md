@@ -1,6 +1,5 @@
 # Introduction
-
-OWASP ZAP provides smartcard-based authentication support for web applications using HTTPS (SSL/TLS) and X.509 client digital certificates.
+ZAP provides smartcard-based authentication support for web applications using HTTPS (SSL/TLS) and X.509 client digital certificates.
 
 Web applications using client digital certificates to authenticate users can request a standard X.509 digital certificate from a file (PKCS#12) or a X.509 digital certificate stored on a smartcard or token (PKCS#11).
 
@@ -14,7 +13,7 @@ Note that smartcard support _does_ work on 64 bit Windows with the Oracle JVM (d
 
 The original ZAP smartcard support ([from version 1.1.0](https://www.zaproxy.org/docs/desktop/releases/1.1.0/)) was merged by Axel from Andiparos.
 
-The purpose of this new (April 2012) project ("OWASP ZAP SmartCard Project") is to extend the currently available smartcard support within ZAP to other national eID cards worldwide (apart from the Belgium, Swiss, and Spanish eID's), as well as, to other proprietary smartcard solutions from commercial vendors (apart from ActivIdentity, Aladdin, or Axalto). The goal is for ZAP to provide the widest smartcard support within the web application security industry to be able to assess the security of any web application using smartcards and eIDs for authentication purposes through HTTPS (SSL/TLS). Besides that, the complementary goal is to extend ZAP with new features that might be required to deal with and manage the different smartcard types.
+The purpose of this new (April 2012) project ("ZAP SmartCard Project") is to extend the currently available smartcard support within ZAP to other national eID cards worldwide (apart from the Belgium, Swiss, and Spanish eID's), as well as, to other proprietary smartcard solutions from commercial vendors (apart from ActivIdentity, Aladdin, or Axalto). The goal is for ZAP to provide the widest smartcard support within the web application security industry to be able to assess the security of any web application using smartcards and eIDs for authentication purposes through HTTPS (SSL/TLS). Besides that, the complementary goal is to extend ZAP with new features that might be required to deal with and manage the different smartcard types.
 
 # drivers.xml
 
@@ -22,7 +21,7 @@ ZAP's drivers.xml configuration file centralizes and simplifies ZAP smartcard su
 
 Since version 1.4.0.1 ZAP provides support for multiple smartcards using the new naming scheme. New smartcards have been added to the SVN repository, and as a result got into the latest stable ZAP versions too. As new smartcard entries are added to ZAP, we try to keep the list below (in alphabetical order) updated:
 
-NOTE: List updated up to OWASP ZAP version 2.6.0.
+NOTE: List updated up to ZAP version 2.6.0.
 
   * ActivIdentity - Windows (x86)
   * Aladdin eToken - Mac OS X
@@ -62,7 +61,7 @@ The most current version of the drivers.xml configuration file is available on t
 
 # How can I contribute to ZAP SmartCard Project?
 
-The new "OWASP ZAP SmartCard Project" requires the implication of the community around the world to provide details and help to test new smartcard types. If you are interested on contributing to it, [send me an e-mail](http://code.google.com/u/raul.siles@gmail.com/) or write to the [OWASP ZAP Google group (mailing list)](https://groups.google.com/group/zaproxy-develop).
+The new "ZAP SmartCard Project" requires the implication of the community around the world to provide details and help to test new smartcard types. If you are interested on contributing to it, [send me an e-mail](http://code.google.com/u/raul.siles@gmail.com/) or write to the [ZAP Google group (mailing list)](https://groups.google.com/group/zaproxy-develop).
 
 You can contribute in very different ways:
   1. Provide details about the existence of a new smartcard or eID that is used in your country of origin or residence for web-based authentication.
@@ -82,13 +81,13 @@ You can contribute in very different ways:
 
 # Working On...
 
-People that are currently working on adding support for new smartcards and eIDs into OWASP ZAP.
+People that are currently working on adding support for new smartcards and eIDs into ZAP.
 
 # More information
 
-[OWASP ZAP SmartCard Project: Goals](http://blog.taddong.com/2012/04/owasp-zap-smartcard-project.html)
+[ZAP SmartCard Project: Goals](http://blog.taddong.com/2012/04/owasp-zap-smartcard-project.html)
 
-[Official OWASP ZAP SmartCard Project Launch](https://groups.google.com/forum/?fromgroups#!topic/zaproxy-develop/1DpU7eS2zqo)
+[Official ZAP SmartCard Project Launch](https://groups.google.com/forum/?fromgroups#!topic/zaproxy-develop/1DpU7eS2zqo)
 
 # List of countries using digital certificates or smartcards
 
